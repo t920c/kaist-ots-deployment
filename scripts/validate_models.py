@@ -12,7 +12,16 @@ MODELS = [
     ("ORIGINAL FP16", "kaist_ots_best.pt", True),
     ("ONNX", "kaist_ots.onnx", False),
     ("TensorRT FP16", "kaist_ots_fp16.engine", False),
-    ("TensorRT INT8", "kaist_ots_int8_mixed.engine", False),
+    (
+        "TensorRT INT8/FP16 Mixed (previous)",
+        "kaist_ots_int8_mixed.engine",
+        False,
+    ),
+    (
+        "TensorRT INT8/FP16 Early Optimized",
+        "kaist_ots_int8_early_fp16.engine",
+        False,
+    ),
 ]
 
 

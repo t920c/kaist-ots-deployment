@@ -21,3 +21,17 @@ configs/dataset.local.yaml
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Generated TensorRT sensitivity intermediates
+models/optimization/
+models/kaist_ots_best.engine
+models/kaist_ots_best.onnx
+
+# Raw optimization output directories
+results/before_optimization/
+results/final_test/
+results/optimized_verification/
+results/sensitivity/
+
+# Generated validation run folders
+results/**/runs/
