@@ -905,7 +905,27 @@ class Exporter:
             if half:
                 config.set_flag(trt.BuilderFlag.FP16)
                 config.set_flag(trt.BuilderFlag.PREFER_PRECISION_CONSTRAINTS)
-                fp16_indices = tuple(range(0, 4)) + tuple(range(11, 14)) + tuple(range(24, 39))
+                default_fp16_indices = (
+                    tuple(range(0, 4))
+                    + tuple(range(11, 14))
+                    + tuple(range(24, 39))
+                )
+                raw_fp16_indices = os.getenv("RGBT_FP16_INDICES", "").strip()
+                if raw_fp16_indices:
+                    fp16_indices = tuple(
+                        sorted(
+                            {
+                                int(value.strip())
+                                for value in raw_fp16_indices.split(",")
+                                if value.strip()
+                            }
+                        )
+                    )
+                else:
+                    fp16_indices = default_fp16_indices
+                LOGGER.info(
+                    f"{prefix} FP16 model indices: {fp16_indices}"
+                )
                 fp16_prefixes = tuple(f"/model.{i}/" for i in fp16_indices)
                 forced_fp16 = 0
                 for i in range(network.num_layers):

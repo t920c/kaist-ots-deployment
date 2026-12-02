@@ -1,0 +1,310 @@
+[
+  {
+    "eo": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_16_14_09_EO.png",
+    "ir": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_16_14_09_IR.png",
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.912598,
+        "xyxy": [
+          864.12,
+          510.94,
+          927.99,
+          670.61
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.657715,
+        "xyxy": [
+          754.27,
+          515.73,
+          814.31,
+          669.65
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.418701,
+        "xyxy": [
+          753.63,
+          514.77,
+          813.67,
+          669.33
+        ]
+      }
+    ],
+    "speed_ms": {
+      "preprocess": 32.72139999999979,
+      "inference": 3.5601999999999023,
+      "postprocess": 93.7064000000003
+    }
+  },
+  {
+    "eo": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_18_34_36_EO.png",
+    "ir": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_18_34_36_IR.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.877441,
+        "xyxy": [
+          733.51,
+          498.8,
+          766.09,
+          588.22
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.778809,
+        "xyxy": [
+          839.53,
+          487.95,
+          874.66,
+          590.13
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.739258,
+        "xyxy": [
+          777.58,
+          502.32,
+          808.88,
+          588.54
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.580566,
+        "xyxy": [
+          890.31,
+          498.16,
+          915.86,
+          590.13
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.454346,
+        "xyxy": [
+          809.52,
+          494.97,
+          843.37,
+          590.77
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.388672,
+        "xyxy": [
+          879.45,
+          500.4,
+          911.38,
+          590.45
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.37207,
+        "xyxy": [
+          809.84,
+          493.69,
+          843.05,
+          589.49
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.37207,
+        "xyxy": [
+          873.38,
+          500.4,
+          897.01,
+          590.45
+        ]
+      }
+    ],
+    "speed_ms": {
+      "preprocess": 3.286199999999795,
+      "inference": 3.010199999999852,
+      "postprocess": 1.5996999999998707
+    }
+  },
+  {
+    "eo": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_18_45_34_EO.png",
+    "ir": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_18_45_34_IR.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.814453,
+        "xyxy": [
+          776.94,
+          507.11,
+          804.41,
+          573.53
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.810059,
+        "xyxy": [
+          811.43,
+          502.0,
+          838.9,
+          573.53
+        ]
+      }
+    ],
+    "speed_ms": {
+      "preprocess": 2.402699999999758,
+      "inference": 2.840399999999743,
+      "postprocess": 1.1571999999997473
+    }
+  },
+  {
+    "eo": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_19_51_10_EO.png",
+    "ir": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_19_51_10_IR.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.896973,
+        "xyxy": [
+          827.72,
+          521.79,
+          891.59,
+          677.63
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.887207,
+        "xyxy": [
+          589.65,
+          509.34,
+          664.7,
+          678.59
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.820801,
+        "xyxy": [
+          942.68,
+          519.56,
+          992.5,
+          678.59
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.790527,
+        "xyxy": [
+          725.85,
+          511.26,
+          783.97,
+          676.67
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.513672,
+        "xyxy": [
+          897.01,
+          502.32,
+          950.02,
+          683.06
+        ]
+      }
+    ],
+    "speed_ms": {
+      "preprocess": 2.4085000000000356,
+      "inference": 3.221200000000035,
+      "postprocess": 1.2020999999999837
+    }
+  },
+  {
+    "eo": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_19_51_51_EO.png",
+    "ir": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_19_51_51_IR.png",
+    "detections": [
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.896973,
+        "xyxy": [
+          672.2,
+          578.0,
+          740.54,
+          677.63
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.890625,
+        "xyxy": [
+          900.21,
+          489.54,
+          959.6,
+          677.95
+        ]
+      },
+      {
+        "class_id": 0,
+        "class_name": "human",
+        "confidence": 0.368408,
+        "xyxy": [
+          835.38,
+          593.01,
+          896.7,
+          676.67
+        ]
+      }
+    ],
+    "speed_ms": {
+      "preprocess": 2.3796999999996515,
+      "inference": 2.741700000000513,
+      "postprocess": 1.141900000000362
+    }
+  },
+  {
+    "eo": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_19_58_20_EO.png",
+    "ir": "samples\\report_inference_6sets\\input\\PcsPhoto-2026_06_24_19_58_20_IR.png",
+    "detections": [
+      {
+        "class_id": 1,
+        "class_name": "dummy",
+        "confidence": 0.89502,
+        "xyxy": [
+          892.22,
+          494.01,
+          957.37,
+          678.59
+        ]
+      }
+    ],
+    "speed_ms": {
+      "preprocess": 2.4448000000001358,
+      "inference": 3.060900000000366,
+      "postprocess": 1.3222999999999985
+    }
+  }
+]
